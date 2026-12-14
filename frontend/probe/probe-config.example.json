@@ -1,0 +1,11 @@
+{
+  "endpoint": "http://localhost:3456/ipc/host/presence",
+  "token": "REPLACE_WITH_TERRARIUM_TOKEN",
+  "intervalSec": 60,
+  "appLabels": {
+    "Code": "VS Code 写代码",
+    "blender": "Blender 捏 3D 模型",
+    "Spotify": "Spotify 听歌",
+    "obs64": "OBS 录屏"
+  }
+}

@@ -1,0 +1,3569 @@
+{
+  "generatedAt": "2026-12-05T18:08:59.070Z",
+  "nodes": [
+    {
+      "name": "TERRARIUM_TOWN_ROOT",
+      "type": "Group",
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "TOWN_base",
+      "type": "Group",
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "TERRAIN_plinth",
+      "type": "Mesh",
+      "position": [
+        0.75,
+        -2.7,
+        3.45
+      ],
+      "center": [
+        0.75,
+        -2.7,
+        3.45
+      ],
+      "size": [
+        31.5,
+        1.4,
+        44.1
+      ]
+    },
+    {
+      "name": "TERRAIN_plateau_high",
+      "type": "Mesh",
+      "position": [
+        0.75,
+        -1.02,
+        -7
+      ],
+      "center": [
+        0.75,
+        -1.02,
+        -7
+      ],
+      "size": [
+        31.5,
+        1.96,
+        23.2
+      ]
+    },
+    {
+      "name": "TERRAIN_terrace_yard",
+      "type": "Mesh",
+      "position": [
+        0.75,
+        -1.4,
+        7.9
+      ],
+      "center": [
+        0.75,
+        -1.4,
+        7.9
+      ],
+      "size": [
+        31.5,
+        1.2,
+        6.6
+      ]
+    },
+    {
+      "name": "TERRAIN_terrace_street",
+      "type": "Mesh",
+      "position": [
+        0.75,
+        -1.8,
+        15.2
+      ],
+      "center": [
+        0.75,
+        -1.8,
+        15.2
+      ],
+      "size": [
+        31.5,
+        0.4,
+        8
+      ]
+    },
+    {
+      "name": "TERRAIN_terrace_corner",
+      "type": "Mesh",
+      "position": [
+        0.75,
+        -2.1,
+        22.35
+      ],
+      "center": [
+        0.75,
+        -2.1,
+        22.35
+      ],
+      "size": [
+        31.5,
+        0.2,
+        6.3
+      ]
+    },
+    {
+      "name": "ROAD_cobble_ring_back",
+      "type": "Mesh",
+      "position": [
+        -1.2,
+        0.03,
+        -9.4
+      ],
+      "center": [
+        -1.2,
+        0.03,
+        -9.4
+      ],
+      "size": [
+        18.4,
+        0.06,
+        1.4
+      ]
+    },
+    {
+      "name": "ROAD_cobble_ring_east",
+      "type": "Mesh",
+      "position": [
+        7.2,
+        0.03,
+        -5.2
+      ],
+      "center": [
+        7.2,
+        0.03,
+        -5.2
+      ],
+      "size": [
+        1.6,
+        0.06,
+        7
+      ]
+    },
+    {
+      "name": "ROAD_cobble_ring_west",
+      "type": "Mesh",
+      "position": [
+        -6.8,
+        0.03,
+        -2.05
+      ],
+      "center": [
+        -6.8,
+        0.03,
+        -2.05
+      ],
+      "size": [
+        1.6,
+        0.06,
+        13.3
+      ]
+    },
+    {
+      "name": "STAIR_sw_yard_0",
+      "type": "Mesh",
+      "position": [
+        -6.8,
+        -0.08,
+        4.7
+      ],
+      "center": [
+        -6.8,
+        -0.08,
+        4.7
+      ],
+      "size": [
+        1.6,
+        0.16,
+        0.34
+      ]
+    },
+    {
+      "name": "STAIR_sw_yard_1",
+      "type": "Mesh",
+      "position": [
+        -6.8,
+        -0.24,
+        5.02
+      ],
+      "center": [
+        -6.8,
+        -0.24,
+        5.02
+      ],
+      "size": [
+        1.6,
+        0.16,
+        0.34
+      ]
+    },
+    {
+      "name": "STAIR_sw_yard_2",
+      "type": "Mesh",
+      "position": [
+        -6.8,
+        -0.4,
+        5.34
+      ],
+      "center": [
+        -6.8,
+        -0.4,
+        5.34
+      ],
+      "size": [
+        1.6,
+        0.16,
+        0.34
+      ]
+    },
+    {
+      "name": "STAIR_sw_yard_3",
+      "type": "Mesh",
+      "position": [
+        -6.8,
+        -0.56,
+        5.66
+      ],
+      "center": [
+        -6.8,
+        -0.56,
+        5.66
+      ],
+      "size": [
+        1.6,
+        0.16,
+        0.34
+      ]
+    },
+    {
+      "name": "STAIR_sw_yard_4",
+      "type": "Mesh",
+      "position": [
+        -6.8,
+        -0.72,
+        5.98
+      ],
+      "center": [
+        -6.8,
+        -0.72,
+        5.98
+      ],
+      "size": [
+        1.6,
+        0.16,
+        0.34
+      ]
+    },
+    {
+      "name": "SLOT_n1_pad",
+      "type": "Mesh",
+      "position": [
+        -9.5,
+        0.03,
+        -14.2
+      ],
+      "center": [
+        -9.5,
+        0.03,
+        -14.2
+      ],
+      "size": [
+        8,
+        0.06,
+        8
+      ]
+    },
+    {
+      "name": "SLOT_n1_sign",
+      "type": "Mesh",
+      "position": [
+        -9.5,
+        1,
+        -10.6
+      ],
+      "center": [
+        -9.5,
+        1,
+        -10.6
+      ],
+      "size": [
+        0.9,
+        0.5,
+        0.06
+      ]
+    },
+    {
+      "name": "SLOT_n2_pad",
+      "type": "Mesh",
+      "position": [
+        0,
+        0.03,
+        -14.2
+      ],
+      "center": [
+        0,
+        0.03,
+        -14.2
+      ],
+      "size": [
+        7.2,
+        0.06,
+        7.2
+      ]
+    },
+    {
+      "name": "SLOT_n2_sign",
+      "type": "Mesh",
+      "position": [
+        0,
+        1,
+        -11
+      ],
+      "center": [
+        0,
+        1,
+        -11
+      ],
+      "size": [
+        0.9,
+        0.5,
+        0.06
+      ]
+    },
+    {
+      "name": "SLOT_e1_pad",
+      "type": "Mesh",
+      "position": [
+        13,
+        0.03,
+        3.5
+      ],
+      "center": [
+        13,
+        0.03,
+        3.5
+      ],
+      "size": [
+        5,
+        0.06,
+        5
+      ]
+    },
+    {
+      "name": "SLOT_e1_sign",
+      "type": "Mesh",
+      "position": [
+        13,
+        1,
+        5.6
+      ],
+      "center": [
+        13,
+        1,
+        5.6
+      ],
+      "size": [
+        0.9,
+        0.5,
+        0.06
+      ]
+    },
+    {
+      "name": "SLOT_ye_pad",
+      "type": "Mesh",
+      "position": [
+        12,
+        -0.77,
+        9.2
+      ],
+      "center": [
+        12,
+        -0.77,
+        9.2
+      ],
+      "size": [
+        5,
+        0.06,
+        3.6
+      ]
+    },
+    {
+      "name": "SLOT_ye_sign",
+      "type": "Mesh",
+      "position": [
+        12,
+        0.2,
+        10.6
+      ],
+      "center": [
+        12,
+        0.2,
+        10.6
+      ],
+      "size": [
+        0.9,
+        0.5,
+        0.06
+      ]
+    },
+    {
+      "name": "SLOT_s1_pad",
+      "type": "Mesh",
+      "position": [
+        -7,
+        -1.57,
+        16.1
+      ],
+      "center": [
+        -7,
+        -1.57,
+        16.1
+      ],
+      "size": [
+        6.8,
+        0.06,
+        5.8
+      ]
+    },
+    {
+      "name": "SLOT_s1_sign",
+      "type": "Mesh",
+      "position": [
+        -7,
+        -0.6,
+        18.6
+      ],
+      "center": [
+        -7,
+        -0.6,
+        18.6
+      ],
+      "size": [
+        0.9,
+        0.5,
+        0.06
+      ]
+    },
+    {
+      "name": "SLOT_s2_pad",
+      "type": "Mesh",
+      "position": [
+        7.6,
+        -1.57,
+        15.8
+      ],
+      "center": [
+        7.6,
+        -1.57,
+        15.8
+      ],
+      "size": [
+        8,
+        0.06,
+        8
+      ]
+    },
+    {
+      "name": "SLOT_s2_sign",
+      "type": "Mesh",
+      "position": [
+        7.6,
+        -0.6,
+        19.4
+      ],
+      "center": [
+        7.6,
+        -0.6,
+        19.4
+      ],
+      "size": [
+        0.9,
+        0.5,
+        0.06
+      ]
+    },
+    {
+      "name": "SLOT_s3_pad",
+      "type": "Mesh",
+      "position": [
+        -7.8,
+        -1.97,
+        22.4
+      ],
+      "center": [
+        -7.8,
+        -1.97,
+        22.4
+      ],
+      "size": [
+        5.4,
+        0.06,
+        4
+      ]
+    },
+    {
+      "name": "SLOT_s3_sign",
+      "type": "Mesh",
+      "position": [
+        -7.8,
+        -1,
+        24
+      ],
+      "center": [
+        -7.8,
+        -1,
+        24
+      ],
+      "size": [
+        0.9,
+        0.5,
+        0.06
+      ]
+    },
+    {
+      "name": "WALL_retaining_south",
+      "type": "Mesh",
+      "position": [
+        -1.5,
+        -0.4,
+        4.75
+      ],
+      "center": [
+        -1.5,
+        -0.4,
+        4.75
+      ],
+      "size": [
+        18,
+        0.8,
+        0.3
+      ]
+    },
+    {
+      "name": "ROAD_cobble_porch",
+      "type": "Mesh",
+      "position": [
+        7,
+        -0.04,
+        0
+      ],
+      "center": [
+        7,
+        -0.04,
+        0
+      ],
+      "size": [
+        2.8,
+        0.08,
+        3.2
+      ]
+    },
+    {
+      "name": "STAIR_apt_yard_0",
+      "type": "Mesh",
+      "position": [
+        7.2,
+        -0.08,
+        4.7
+      ],
+      "center": [
+        7.2,
+        -0.08,
+        4.7
+      ],
+      "size": [
+        1.6,
+        0.16,
+        0.34
+      ]
+    },
+    {
+      "name": "STAIR_apt_yard_1",
+      "type": "Mesh",
+      "position": [
+        7.2,
+        -0.24,
+        5.02
+      ],
+      "center": [
+        7.2,
+        -0.24,
+        5.02
+      ],
+      "size": [
+        1.6,
+        0.16,
+        0.34
+      ]
+    },
+    {
+      "name": "STAIR_apt_yard_2",
+      "type": "Mesh",
+      "position": [
+        7.2,
+        -0.4,
+        5.34
+      ],
+      "center": [
+        7.2,
+        -0.4,
+        5.34
+      ],
+      "size": [
+        1.6,
+        0.16,
+        0.34
+      ]
+    },
+    {
+      "name": "STAIR_apt_yard_3",
+      "type": "Mesh",
+      "position": [
+        7.2,
+        -0.56,
+        5.66
+      ],
+      "center": [
+        7.2,
+        -0.56,
+        5.66
+      ],
+      "size": [
+        1.6,
+        0.16,
+        0.34
+      ]
+    },
+    {
+      "name": "STAIR_apt_yard_4",
+      "type": "Mesh",
+      "position": [
+        7.2,
+        -0.72,
+        5.98
+      ],
+      "center": [
+        7.2,
+        -0.72,
+        5.98
+      ],
+      "size": [
+        1.6,
+        0.16,
+        0.34
+      ]
+    },
+    {
+      "name": "ROAD_cobble_east_walk",
+      "type": "Mesh",
+      "position": [
+        7.2,
+        -0.02,
+        3
+      ],
+      "center": [
+        7.2,
+        -0.02,
+        3
+      ],
+      "size": [
+        1.6,
+        0.06,
+        3.2
+      ]
+    },
+    {
+      "name": "ROAD_cobble_yard",
+      "type": "Mesh",
+      "position": [
+        0,
+        -0.82,
+        8.8
+      ],
+      "center": [
+        0,
+        -0.82,
+        8.8
+      ],
+      "size": [
+        10,
+        0.06,
+        4.4
+      ]
+    },
+    {
+      "name": "FURN_yard_bench",
+      "type": "Mesh",
+      "position": [
+        -2.4,
+        -0.57,
+        8.1
+      ],
+      "center": [
+        -2.4,
+        -0.57,
+        8.1
+      ],
+      "size": [
+        1.5,
+        0.45,
+        0.5
+      ]
+    },
+    {
+      "name": "PROP_red_mailbox",
+      "type": "Mesh",
+      "position": [
+        4.8,
+        -0.27,
+        8.1
+      ],
+      "center": [
+        4.8,
+        -0.27,
+        8.1
+      ],
+      "size": [
+        0.4,
+        1.05,
+        0.35
+      ],
+      "userData": {
+        "propKey": "red_mailbox"
+      }
+    },
+    {
+      "name": "TREE_yard_tree_w",
+      "type": "Group",
+      "position": [
+        -5.5,
+        -0.8,
+        10.3
+      ]
+    },
+    {
+      "name": "FOLIAGE_yard_tree_w",
+      "type": "Group",
+      "position": [
+        -5.5,
+        0.465,
+        10.3
+      ]
+    },
+    {
+      "name": "TREE_yard_tree_e",
+      "type": "Group",
+      "position": [
+        8.8,
+        -0.8,
+        9.2
+      ]
+    },
+    {
+      "name": "FOLIAGE_yard_tree_e",
+      "type": "Group",
+      "position": [
+        8.8,
+        0.3,
+        9.2
+      ]
+    },
+    {
+      "name": "STAIR_alley_mid_0",
+      "type": "Mesh",
+      "position": [
+        0,
+        -0.88,
+        11.35
+      ],
+      "center": [
+        0,
+        -0.88,
+        11.35
+      ],
+      "size": [
+        3.6,
+        0.16,
+        0.34
+      ]
+    },
+    {
+      "name": "STAIR_alley_mid_1",
+      "type": "Mesh",
+      "position": [
+        0,
+        -1.04,
+        11.67
+      ],
+      "center": [
+        0,
+        -1.04,
+        11.67
+      ],
+      "size": [
+        3.6,
+        0.16,
+        0.34
+      ]
+    },
+    {
+      "name": "STAIR_alley_mid_2",
+      "type": "Mesh",
+      "position": [
+        0,
+        -1.2,
+        11.99
+      ],
+      "center": [
+        0,
+        -1.2,
+        11.99
+      ],
+      "size": [
+        3.6,
+        0.16,
+        0.34
+      ]
+    },
+    {
+      "name": "STAIR_alley_mid_3",
+      "type": "Mesh",
+      "position": [
+        0,
+        -1.36,
+        12.31
+      ],
+      "center": [
+        0,
+        -1.36,
+        12.31
+      ],
+      "size": [
+        3.6,
+        0.16,
+        0.34
+      ]
+    },
+    {
+      "name": "STAIR_alley_mid_4",
+      "type": "Mesh",
+      "position": [
+        0,
+        -1.52,
+        12.63
+      ],
+      "center": [
+        0,
+        -1.52,
+        12.63
+      ],
+      "size": [
+        3.6,
+        0.16,
+        0.34
+      ]
+    },
+    {
+      "name": "ROAD_cobble_alley",
+      "type": "Mesh",
+      "position": [
+        0,
+        -1.62,
+        16.2
+      ],
+      "center": [
+        0,
+        -1.62,
+        16.2
+      ],
+      "size": [
+        6.4,
+        0.06,
+        7
+      ]
+    },
+    {
+      "name": "STAIR_alley_south_0",
+      "type": "Mesh",
+      "position": [
+        0,
+        -1.6633,
+        19.35
+      ],
+      "center": [
+        0,
+        -1.6633,
+        19.35
+      ],
+      "size": [
+        3.6,
+        0.14,
+        0.36
+      ]
+    },
+    {
+      "name": "STAIR_alley_south_1",
+      "type": "Mesh",
+      "position": [
+        0,
+        -1.7967,
+        19.71
+      ],
+      "center": [
+        0,
+        -1.7967,
+        19.71
+      ],
+      "size": [
+        3.6,
+        0.14,
+        0.36
+      ]
+    },
+    {
+      "name": "STAIR_alley_south_2",
+      "type": "Mesh",
+      "position": [
+        0,
+        -1.93,
+        20.07
+      ],
+      "center": [
+        0,
+        -1.93,
+        20.07
+      ],
+      "size": [
+        3.6,
+        0.14,
+        0.36
+      ]
+    },
+    {
+      "name": "ROAD_cobble_corner",
+      "type": "Mesh",
+      "position": [
+        0,
+        -2.02,
+        22.4
+      ],
+      "center": [
+        0,
+        -2.02,
+        22.4
+      ],
+      "size": [
+        12,
+        0.06,
+        4.2
+      ]
+    },
+    {
+      "name": "BLDG_store_body",
+      "type": "Mesh",
+      "position": [
+        -11,
+        0.3,
+        9.2
+      ],
+      "center": [
+        -11,
+        0.3,
+        9.2
+      ],
+      "size": [
+        5.4,
+        2.2,
+        4
+      ]
+    },
+    {
+      "name": "BLDG_store_fascia",
+      "type": "Mesh",
+      "position": [
+        -11,
+        1.45,
+        9.2
+      ],
+      "center": [
+        -11,
+        1.45,
+        9.2
+      ],
+      "size": [
+        5.5,
+        0.28,
+        4.1
+      ]
+    },
+    {
+      "name": "WINDOW_GLOW_store_front",
+      "type": "Mesh",
+      "position": [
+        -11,
+        0.3,
+        11.22
+      ],
+      "center": [
+        -11,
+        0.3,
+        11.22
+      ],
+      "size": [
+        3,
+        1.2,
+        0.08
+      ]
+    },
+    {
+      "name": "PROP_signpost",
+      "type": "Mesh",
+      "position": [
+        5.2,
+        -1.25,
+        22.4
+      ],
+      "center": [
+        5.2,
+        -1.25,
+        22.4
+      ],
+      "size": [
+        0.2,
+        1.5,
+        0.2
+      ],
+      "userData": {
+        "propKey": "signpost"
+      }
+    },
+    {
+      "name": "PROP_signpost_board",
+      "type": "Mesh",
+      "position": [
+        5.2,
+        -0.75,
+        22.4
+      ],
+      "center": [
+        5.2,
+        -0.75,
+        22.4
+      ],
+      "size": [
+        1.1,
+        0.36,
+        0.08
+      ]
+    },
+    {
+      "name": "TREE_corner_tree_e",
+      "type": "Group",
+      "position": [
+        9.2,
+        -2,
+        22.6
+      ]
+    },
+    {
+      "name": "FOLIAGE_corner_tree_e",
+      "type": "Group",
+      "position": [
+        9.2,
+        -1.065,
+        22.6
+      ]
+    },
+    {
+      "name": "GROUP_street_yard_w",
+      "type": "Group",
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "POST_street_yard_w",
+      "type": "Mesh",
+      "position": [
+        -4.2,
+        0.25,
+        10.6
+      ],
+      "center": [
+        -4.2,
+        0.25,
+        10.6
+      ],
+      "size": [
+        0.08,
+        2.1,
+        0.08
+      ]
+    },
+    {
+      "name": "LAMP_SHADE_street_yard_w",
+      "type": "Mesh",
+      "position": [
+        -4.2,
+        1.4,
+        10.6
+      ],
+      "center": [
+        -4.2,
+        1.4,
+        10.6
+      ],
+      "size": [
+        0.26,
+        0.26,
+        0.26
+      ]
+    },
+    {
+      "name": "LIGHT_lamp_street_yard_w",
+      "type": "PointLight",
+      "position": [
+        -4.2,
+        1.25,
+        10.6
+      ],
+      "userData": {
+        "three_distance": 6,
+        "three_decay": 1.6
+      }
+    },
+    {
+      "name": "GROUP_street_yard_e",
+      "type": "Group",
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "POST_street_yard_e",
+      "type": "Mesh",
+      "position": [
+        4.2,
+        0.25,
+        10.6
+      ],
+      "center": [
+        4.2,
+        0.25,
+        10.6
+      ],
+      "size": [
+        0.08,
+        2.1,
+        0.08
+      ]
+    },
+    {
+      "name": "LAMP_SHADE_street_yard_e",
+      "type": "Mesh",
+      "position": [
+        4.2,
+        1.4,
+        10.6
+      ],
+      "center": [
+        4.2,
+        1.4,
+        10.6
+      ],
+      "size": [
+        0.26,
+        0.26,
+        0.26
+      ]
+    },
+    {
+      "name": "LIGHT_lamp_street_yard_e",
+      "type": "PointLight",
+      "position": [
+        4.2,
+        1.25,
+        10.6
+      ],
+      "userData": {
+        "three_distance": 6,
+        "three_decay": 1.6
+      }
+    },
+    {
+      "name": "GROUP_street_alley_w",
+      "type": "Group",
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "POST_street_alley_w",
+      "type": "Mesh",
+      "position": [
+        -2.7,
+        -0.55,
+        18.6
+      ],
+      "center": [
+        -2.7,
+        -0.55,
+        18.6
+      ],
+      "size": [
+        0.08,
+        2.1,
+        0.08
+      ]
+    },
+    {
+      "name": "LAMP_SHADE_street_alley_w",
+      "type": "Mesh",
+      "position": [
+        -2.7,
+        0.6,
+        18.6
+      ],
+      "center": [
+        -2.7,
+        0.6,
+        18.6
+      ],
+      "size": [
+        0.26,
+        0.26,
+        0.26
+      ]
+    },
+    {
+      "name": "LIGHT_lamp_street_alley_w",
+      "type": "PointLight",
+      "position": [
+        -2.7,
+        0.45,
+        18.6
+      ],
+      "userData": {
+        "three_distance": 6,
+        "three_decay": 1.6
+      }
+    },
+    {
+      "name": "GROUP_street_alley_e",
+      "type": "Group",
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "POST_street_alley_e",
+      "type": "Mesh",
+      "position": [
+        2.7,
+        -0.55,
+        18.6
+      ],
+      "center": [
+        2.7,
+        -0.55,
+        18.6
+      ],
+      "size": [
+        0.08,
+        2.1,
+        0.08
+      ]
+    },
+    {
+      "name": "LAMP_SHADE_street_alley_e",
+      "type": "Mesh",
+      "position": [
+        2.7,
+        0.6,
+        18.6
+      ],
+      "center": [
+        2.7,
+        0.6,
+        18.6
+      ],
+      "size": [
+        0.26,
+        0.26,
+        0.26
+      ]
+    },
+    {
+      "name": "LIGHT_lamp_street_alley_e",
+      "type": "PointLight",
+      "position": [
+        2.7,
+        0.45,
+        18.6
+      ],
+      "userData": {
+        "three_distance": 6,
+        "three_decay": 1.6
+      }
+    },
+    {
+      "name": "ANCHOR_apartment",
+      "type": "Object3D",
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "ANCHOR_cafe",
+      "type": "Object3D",
+      "position": [
+        -11.4,
+        0,
+        1.2
+      ]
+    },
+    {
+      "name": "ANCHOR_library",
+      "type": "Object3D",
+      "position": [
+        12.6,
+        0,
+        -6.4
+      ]
+    },
+    {
+      "name": "HIT_VENUE_apartment",
+      "type": "Mesh",
+      "position": [
+        0,
+        1.4,
+        0
+      ],
+      "center": [
+        0,
+        1.4,
+        0
+      ],
+      "size": [
+        11.4,
+        3,
+        9.4
+      ],
+      "userData": {
+        "venueId": "apartment"
+      }
+    },
+    {
+      "name": "HIT_VENUE_front_yard",
+      "type": "Mesh",
+      "position": [
+        0,
+        0.1,
+        8.8
+      ],
+      "center": [
+        0,
+        0.1,
+        8.8
+      ],
+      "size": [
+        12,
+        1.8,
+        5.2
+      ],
+      "userData": {
+        "venueId": "front_yard"
+      }
+    },
+    {
+      "name": "HIT_VENUE_convenience_store",
+      "type": "Mesh",
+      "position": [
+        -11,
+        0.4,
+        9.2
+      ],
+      "center": [
+        -11,
+        0.4,
+        9.2
+      ],
+      "size": [
+        5.8,
+        2.4,
+        4.4
+      ],
+      "userData": {
+        "venueId": "convenience_store"
+      }
+    },
+    {
+      "name": "HIT_VENUE_signpost",
+      "type": "Mesh",
+      "position": [
+        5.2,
+        -1.1,
+        22.4
+      ],
+      "center": [
+        5.2,
+        -1.1,
+        22.4
+      ],
+      "size": [
+        4.6,
+        1.8,
+        4.2
+      ],
+      "userData": {
+        "venueId": "signpost"
+      }
+    },
+    {
+      "name": "WP_TOWN_porch_e",
+      "type": "Object3D",
+      "position": [
+        7.2,
+        0,
+        -0.65
+      ]
+    },
+    {
+      "name": "WP_TOWN_apt_stair_top",
+      "type": "Object3D",
+      "position": [
+        7.2,
+        0,
+        1.2
+      ]
+    },
+    {
+      "name": "WP_TOWN_apt_stair_mid",
+      "type": "Object3D",
+      "position": [
+        7.2,
+        -0.4,
+        3.8
+      ]
+    },
+    {
+      "name": "WP_TOWN_yard_entry",
+      "type": "Object3D",
+      "position": [
+        7.2,
+        -0.8,
+        6.6
+      ]
+    },
+    {
+      "name": "WP_TOWN_ring_e1",
+      "type": "Object3D",
+      "position": [
+        7.2,
+        0,
+        -3
+      ]
+    },
+    {
+      "name": "WP_TOWN_ring_ne",
+      "type": "Object3D",
+      "position": [
+        7.2,
+        0,
+        -6.4
+      ]
+    },
+    {
+      "name": "WP_TOWN_ring_ne2",
+      "type": "Object3D",
+      "position": [
+        7.2,
+        0,
+        -9.4
+      ]
+    },
+    {
+      "name": "WP_TOWN_ring_n",
+      "type": "Object3D",
+      "position": [
+        0,
+        0,
+        -9.4
+      ]
+    },
+    {
+      "name": "WP_TOWN_ring_nw",
+      "type": "Object3D",
+      "position": [
+        -6.8,
+        0,
+        -9.4
+      ]
+    },
+    {
+      "name": "WP_TOWN_ring_w1",
+      "type": "Object3D",
+      "position": [
+        -6.8,
+        0,
+        -4
+      ]
+    },
+    {
+      "name": "WP_TOWN_ring_w2",
+      "type": "Object3D",
+      "position": [
+        -6.8,
+        0,
+        1.2
+      ]
+    },
+    {
+      "name": "WP_TOWN_ring_w3",
+      "type": "Object3D",
+      "position": [
+        -6.8,
+        0,
+        3.4
+      ]
+    },
+    {
+      "name": "WP_TOWN_sw_stair_top",
+      "type": "Object3D",
+      "position": [
+        -6.8,
+        0,
+        4.6
+      ]
+    },
+    {
+      "name": "WP_TOWN_sw_stair_bot",
+      "type": "Object3D",
+      "position": [
+        -6.8,
+        -0.8,
+        6.4
+      ]
+    },
+    {
+      "name": "WP_TOWN_yard_center",
+      "type": "Object3D",
+      "position": [
+        0,
+        -0.8,
+        8.8
+      ]
+    },
+    {
+      "name": "WP_TOWN_yard_bench",
+      "type": "Object3D",
+      "position": [
+        -2.4,
+        -0.8,
+        8.4
+      ]
+    },
+    {
+      "name": "WP_TOWN_yard_mailbox",
+      "type": "Object3D",
+      "position": [
+        3.2,
+        -0.8,
+        9.8
+      ]
+    },
+    {
+      "name": "WP_TOWN_yard_west",
+      "type": "Object3D",
+      "position": [
+        -5,
+        -0.8,
+        7.4
+      ]
+    },
+    {
+      "name": "WP_TOWN_alley_stair_top",
+      "type": "Object3D",
+      "position": [
+        0,
+        -0.8,
+        11.2
+      ]
+    },
+    {
+      "name": "WP_TOWN_alley_stair_bot",
+      "type": "Object3D",
+      "position": [
+        0,
+        -1.6,
+        13
+      ]
+    },
+    {
+      "name": "WP_TOWN_alley_mid",
+      "type": "Object3D",
+      "position": [
+        0,
+        -1.6,
+        16.1
+      ]
+    },
+    {
+      "name": "WP_TOWN_cafe_door",
+      "type": "Object3D",
+      "position": [
+        -7.8,
+        0,
+        1.2
+      ]
+    },
+    {
+      "name": "WP_TOWN_library_door",
+      "type": "Object3D",
+      "position": [
+        8.8,
+        0,
+        -6.4
+      ]
+    },
+    {
+      "name": "WP_TOWN_store_front",
+      "type": "Object3D",
+      "position": [
+        -7.4,
+        -0.8,
+        8.8
+      ]
+    },
+    {
+      "name": "WP_TOWN_alley_south",
+      "type": "Object3D",
+      "position": [
+        0,
+        -2,
+        21.8
+      ]
+    },
+    {
+      "name": "WP_TOWN_signpost_spot",
+      "type": "Object3D",
+      "position": [
+        3.8,
+        -2,
+        22
+      ]
+    },
+    {
+      "name": "WP_TOWN_slot_n1",
+      "type": "Object3D",
+      "position": [
+        -9.5,
+        0,
+        -9.4
+      ]
+    },
+    {
+      "name": "WP_TOWN_slot_n2",
+      "type": "Object3D",
+      "position": [
+        0,
+        0,
+        -10.4
+      ]
+    },
+    {
+      "name": "WP_TOWN_slot_e1",
+      "type": "Object3D",
+      "position": [
+        10,
+        0,
+        3.5
+      ]
+    },
+    {
+      "name": "WP_TOWN_slot_ye",
+      "type": "Object3D",
+      "position": [
+        9.6,
+        -0.8,
+        9.2
+      ]
+    },
+    {
+      "name": "WP_TOWN_slot_s1",
+      "type": "Object3D",
+      "position": [
+        -3.4,
+        -1.6,
+        16.1
+      ]
+    },
+    {
+      "name": "WP_TOWN_slot_s2",
+      "type": "Object3D",
+      "position": [
+        3.4,
+        -1.6,
+        15.6
+      ]
+    },
+    {
+      "name": "WP_TOWN_slot_s3",
+      "type": "Object3D",
+      "position": [
+        -4.2,
+        -2,
+        22
+      ]
+    },
+    {
+      "name": "WP_TOWN_tpl_outdoor_park_door",
+      "type": "Object3D",
+      "position": [
+        7.6,
+        -1.6,
+        18
+      ]
+    },
+    {
+      "name": "WP_TOWN_tpl_cozy_shop_door",
+      "type": "Object3D",
+      "position": [
+        -9.5,
+        0,
+        -12
+      ]
+    },
+    {
+      "name": "WP_TOWN_tpl_quiet_corner_door",
+      "type": "Object3D",
+      "position": [
+        0,
+        0,
+        -12
+      ]
+    },
+    {
+      "name": "VENUE_cafe_corner",
+      "type": "Group",
+      "position": [
+        -11.4,
+        0,
+        1.2
+      ]
+    },
+    {
+      "name": "FLOOR_cafe",
+      "type": "Mesh",
+      "position": [
+        -11.4,
+        0.06,
+        1.2
+      ],
+      "center": [
+        -11.4,
+        0.06,
+        1.2
+      ],
+      "size": [
+        6.8,
+        0.12,
+        5.8
+      ]
+    },
+    {
+      "name": "WALL_cafe_n",
+      "type": "Mesh",
+      "position": [
+        -11.4,
+        1.25,
+        -1.62
+      ],
+      "center": [
+        -11.4,
+        1.25,
+        -1.62
+      ],
+      "size": [
+        6.8,
+        2.5,
+        0.16
+      ]
+    },
+    {
+      "name": "WALL_cafe_w",
+      "type": "Mesh",
+      "position": [
+        -14.72,
+        1.25,
+        1.2
+      ],
+      "center": [
+        -14.72,
+        1.25,
+        1.2
+      ],
+      "size": [
+        0.16,
+        2.5,
+        5.8
+      ]
+    },
+    {
+      "name": "WALL_FRONT_cafe_corner_s",
+      "type": "Mesh",
+      "position": [
+        -11.4,
+        1.25,
+        4.02
+      ],
+      "center": [
+        -11.4,
+        1.25,
+        4.02
+      ],
+      "size": [
+        6.8,
+        2.5,
+        0.16
+      ]
+    },
+    {
+      "name": "WALL_FRONT_cafe_corner_e",
+      "type": "Mesh",
+      "position": [
+        -8.08,
+        1.25,
+        1.2
+      ],
+      "center": [
+        -8.08,
+        1.25,
+        1.2
+      ],
+      "size": [
+        0.16,
+        2.5,
+        5.8
+      ]
+    },
+    {
+      "name": "ROOF_cafe_corner",
+      "type": "Mesh",
+      "position": [
+        -11.4,
+        2.68,
+        1.2
+      ],
+      "center": [
+        -11.4,
+        2.68,
+        1.2
+      ],
+      "size": [
+        7.2,
+        0.36,
+        6.2
+      ]
+    },
+    {
+      "name": "WINDOW_GLOW_cafe_rain",
+      "type": "Mesh",
+      "position": [
+        -8.02,
+        1.35,
+        0.6
+      ],
+      "center": [
+        -8.02,
+        1.35,
+        0.6
+      ],
+      "size": [
+        0.08,
+        1.3,
+        2.2
+      ]
+    },
+    {
+      "name": "PROP_cafe_counter",
+      "type": "Mesh",
+      "position": [
+        -11.2,
+        0.54,
+        -0.45
+      ],
+      "center": [
+        -11.2,
+        0.54,
+        -0.45
+      ],
+      "size": [
+        3.4,
+        0.96,
+        0.72
+      ],
+      "userData": {
+        "propKey": "cafe_counter"
+      }
+    },
+    {
+      "name": "PROP_jukebox",
+      "type": "Mesh",
+      "position": [
+        -13.8,
+        0.74,
+        -0.7
+      ],
+      "center": [
+        -13.8,
+        0.74,
+        -0.7
+      ],
+      "size": [
+        0.72,
+        1.35,
+        0.56
+      ],
+      "userData": {
+        "propKey": "jukebox"
+      }
+    },
+    {
+      "name": "FURN_cafe_booth_1",
+      "type": "Mesh",
+      "position": [
+        -13.6,
+        0.44,
+        1.4
+      ],
+      "center": [
+        -13.6,
+        0.44,
+        1.4
+      ],
+      "size": [
+        1.2,
+        0.75,
+        0.85
+      ]
+    },
+    {
+      "name": "FURN_cafe_booth_2",
+      "type": "Mesh",
+      "position": [
+        -13.6,
+        0.44,
+        2.8
+      ],
+      "center": [
+        -13.6,
+        0.44,
+        2.8
+      ],
+      "size": [
+        1.2,
+        0.75,
+        0.85
+      ]
+    },
+    {
+      "name": "NPC_barista_01",
+      "type": "Object3D",
+      "position": [
+        -11.2,
+        0.12,
+        -1.05
+      ],
+      "userData": {
+        "npcId": "barista_01"
+      }
+    },
+    {
+      "name": "LAMP_SHADE_cafe_main",
+      "type": "Mesh",
+      "position": [
+        -11.4,
+        2.2,
+        0.9
+      ],
+      "center": [
+        -11.4,
+        2.2,
+        0.9
+      ],
+      "size": [
+        0.36,
+        0.2,
+        0.36
+      ]
+    },
+    {
+      "name": "LIGHT_lamp_cafe_main",
+      "type": "PointLight",
+      "position": [
+        -11.4,
+        2,
+        0.9
+      ],
+      "userData": {
+        "three_distance": 6.5,
+        "three_decay": 1.6
+      }
+    },
+    {
+      "name": "HIT_VENUE_cafe_corner",
+      "type": "Mesh",
+      "position": [
+        -11.4,
+        1.45,
+        1.2
+      ],
+      "center": [
+        -11.4,
+        1.45,
+        1.2
+      ],
+      "size": [
+        7.2,
+        2.9,
+        6.2
+      ],
+      "userData": {
+        "venueId": "cafe_corner"
+      }
+    },
+    {
+      "name": "WP_cafe_entry",
+      "type": "Object3D",
+      "position": [
+        -8.5,
+        0,
+        1.2
+      ]
+    },
+    {
+      "name": "WP_cafe_bar_1",
+      "type": "Object3D",
+      "position": [
+        -11.2,
+        0,
+        0.2
+      ]
+    },
+    {
+      "name": "WP_cafe_booth_1",
+      "type": "Object3D",
+      "position": [
+        -13.4,
+        0,
+        1.3
+      ]
+    },
+    {
+      "name": "WP_cafe_booth_2",
+      "type": "Object3D",
+      "position": [
+        -13.4,
+        0,
+        2.7
+      ]
+    },
+    {
+      "name": "WP_cafe_jukebox",
+      "type": "Object3D",
+      "position": [
+        -13.2,
+        0,
+        -0.6
+      ]
+    },
+    {
+      "name": "VENUE_community_library",
+      "type": "Group",
+      "position": [
+        12.6,
+        0,
+        -6.4
+      ]
+    },
+    {
+      "name": "FLOOR_library",
+      "type": "Mesh",
+      "position": [
+        12.6,
+        0.06,
+        -6.4
+      ],
+      "center": [
+        12.6,
+        0.06,
+        -6.4
+      ],
+      "size": [
+        7.2,
+        0.12,
+        6
+      ]
+    },
+    {
+      "name": "WALL_lib_n",
+      "type": "Mesh",
+      "position": [
+        12.6,
+        1.275,
+        -9.32
+      ],
+      "center": [
+        12.6,
+        1.275,
+        -9.32
+      ],
+      "size": [
+        7.2,
+        2.55,
+        0.16
+      ]
+    },
+    {
+      "name": "WALL_lib_w",
+      "type": "Mesh",
+      "position": [
+        9.08,
+        1.275,
+        -6.4
+      ],
+      "center": [
+        9.08,
+        1.275,
+        -6.4
+      ],
+      "size": [
+        0.16,
+        2.55,
+        6
+      ]
+    },
+    {
+      "name": "WALL_FRONT_community_library_s",
+      "type": "Mesh",
+      "position": [
+        12.6,
+        1.275,
+        -3.48
+      ],
+      "center": [
+        12.6,
+        1.275,
+        -3.48
+      ],
+      "size": [
+        7.2,
+        2.55,
+        0.16
+      ]
+    },
+    {
+      "name": "WALL_FRONT_community_library_e",
+      "type": "Mesh",
+      "position": [
+        16.12,
+        1.275,
+        -6.4
+      ],
+      "center": [
+        16.12,
+        1.275,
+        -6.4
+      ],
+      "size": [
+        0.16,
+        2.55,
+        6
+      ]
+    },
+    {
+      "name": "ROOF_community_library",
+      "type": "Mesh",
+      "position": [
+        12.6,
+        2.72,
+        -6.4
+      ],
+      "center": [
+        12.6,
+        2.72,
+        -6.4
+      ],
+      "size": [
+        7.6,
+        0.34,
+        6.4
+      ]
+    },
+    {
+      "name": "FURN_lib_shelf_1",
+      "type": "Mesh",
+      "position": [
+        13.8,
+        1.15,
+        -8.95
+      ],
+      "center": [
+        13.8,
+        1.15,
+        -8.95
+      ],
+      "size": [
+        2.4,
+        2.1,
+        0.45
+      ]
+    },
+    {
+      "name": "BOARD_library",
+      "type": "Mesh",
+      "position": [
+        11.1,
+        1.45,
+        -9.18
+      ],
+      "center": [
+        11.1,
+        1.45,
+        -9.18
+      ],
+      "size": [
+        1.8,
+        1.05,
+        0
+      ]
+    },
+    {
+      "name": "FURN_lib_table",
+      "type": "Mesh",
+      "position": [
+        12.8,
+        0.44,
+        -6.2
+      ],
+      "center": [
+        12.8,
+        0.44,
+        -6.2
+      ],
+      "size": [
+        2.4,
+        0.76,
+        1.1
+      ]
+    },
+    {
+      "name": "PROP_newsstand",
+      "type": "Mesh",
+      "position": [
+        8.65,
+        0.75,
+        -5
+      ],
+      "center": [
+        8.65,
+        0.75,
+        -5
+      ],
+      "size": [
+        0.75,
+        1.5,
+        1.4
+      ],
+      "userData": {
+        "propKey": "newsstand"
+      }
+    },
+    {
+      "name": "LAMP_SHADE_newsstand_alert",
+      "type": "Mesh",
+      "position": [
+        8.65,
+        1.68,
+        -5
+      ],
+      "center": [
+        8.65,
+        1.68,
+        -5
+      ],
+      "size": [
+        0.2,
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "name": "LIGHT_lamp_newsstand_alert",
+      "type": "PointLight",
+      "position": [
+        8.65,
+        1.85,
+        -5
+      ],
+      "userData": {
+        "three_distance": 3.2,
+        "three_decay": 1.8
+      }
+    },
+    {
+      "name": "WINDOW_GLOW_lib_front",
+      "type": "Mesh",
+      "position": [
+        12.6,
+        1.35,
+        -3.42
+      ],
+      "center": [
+        12.6,
+        1.35,
+        -3.42
+      ],
+      "size": [
+        2.6,
+        1.3,
+        0.08
+      ]
+    },
+    {
+      "name": "LAMP_SHADE_lib_main",
+      "type": "Mesh",
+      "position": [
+        12.6,
+        2.25,
+        -6.4
+      ],
+      "center": [
+        12.6,
+        2.25,
+        -6.4
+      ],
+      "size": [
+        0.36,
+        0.2,
+        0.36
+      ]
+    },
+    {
+      "name": "LIGHT_lamp_lib_main",
+      "type": "PointLight",
+      "position": [
+        12.6,
+        2.05,
+        -6.4
+      ],
+      "userData": {
+        "three_distance": 6.8,
+        "three_decay": 1.6
+      }
+    },
+    {
+      "name": "HIT_VENUE_community_library",
+      "type": "Mesh",
+      "position": [
+        12.6,
+        1.45,
+        -6.4
+      ],
+      "center": [
+        12.6,
+        1.45,
+        -6.4
+      ],
+      "size": [
+        7.6,
+        2.9,
+        6.4
+      ],
+      "userData": {
+        "venueId": "community_library"
+      }
+    },
+    {
+      "name": "WP_lib_entry",
+      "type": "Object3D",
+      "position": [
+        9.6,
+        0,
+        -6.4
+      ]
+    },
+    {
+      "name": "WP_lib_table_1",
+      "type": "Object3D",
+      "position": [
+        12.2,
+        0,
+        -6.5
+      ]
+    },
+    {
+      "name": "WP_lib_table_2",
+      "type": "Object3D",
+      "position": [
+        13.8,
+        0,
+        -6.5
+      ]
+    },
+    {
+      "name": "WP_lib_shelf",
+      "type": "Object3D",
+      "position": [
+        12.6,
+        0,
+        -8.3
+      ]
+    },
+    {
+      "name": "WP_lib_board",
+      "type": "Object3D",
+      "position": [
+        10.8,
+        0,
+        -8.3
+      ]
+    },
+    {
+      "name": "WP_lib_newsstand",
+      "type": "Object3D",
+      "position": [
+        8.8,
+        0,
+        -4.9
+      ]
+    },
+    {
+      "name": "TPL_outdoor_park",
+      "type": "Group",
+      "position": [
+        7.6,
+        -1.6,
+        15.8
+      ]
+    },
+    {
+      "name": "FLOOR_tpl_outdoor_park",
+      "type": "Mesh",
+      "position": [
+        7.6,
+        -1.68,
+        15.8
+      ],
+      "center": [
+        7.6,
+        -1.68,
+        15.8
+      ],
+      "size": [
+        8,
+        0.16,
+        8
+      ]
+    },
+    {
+      "name": "FURN_tpl_bench",
+      "type": "Mesh",
+      "position": [
+        6.8,
+        -1.36,
+        14.4
+      ],
+      "center": [
+        6.8,
+        -1.36,
+        14.4
+      ],
+      "size": [
+        1.8,
+        0.48,
+        0.55
+      ]
+    },
+    {
+      "name": "TREE_tpl_park_tree",
+      "type": "Group",
+      "position": [
+        5.2,
+        -1.6,
+        13.8
+      ]
+    },
+    {
+      "name": "FOLIAGE_tpl_park_tree",
+      "type": "Group",
+      "position": [
+        5.2,
+        -0.39,
+        13.8
+      ]
+    },
+    {
+      "name": "GROUP_tpl_park",
+      "type": "Group",
+      "position": [
+        7.6,
+        -1.6,
+        15.8
+      ]
+    },
+    {
+      "name": "POST_tpl_park",
+      "type": "Mesh",
+      "position": [
+        10,
+        -0.55,
+        14
+      ],
+      "center": [
+        10,
+        -0.55,
+        14
+      ],
+      "size": [
+        0.08,
+        2.1,
+        0.08
+      ]
+    },
+    {
+      "name": "LAMP_SHADE_tpl_park",
+      "type": "Mesh",
+      "position": [
+        10,
+        0.6,
+        14
+      ],
+      "center": [
+        10,
+        0.6,
+        14
+      ],
+      "size": [
+        0.26,
+        0.26,
+        0.26
+      ]
+    },
+    {
+      "name": "LIGHT_lamp_tpl_park",
+      "type": "PointLight",
+      "position": [
+        10,
+        0.45,
+        14
+      ],
+      "userData": {
+        "three_distance": 6,
+        "three_decay": 1.6
+      }
+    },
+    {
+      "name": "BOARD_tpl_sign",
+      "type": "Mesh",
+      "position": [
+        6,
+        -0.25,
+        12.95
+      ],
+      "center": [
+        6,
+        -0.25,
+        12.95
+      ],
+      "size": [
+        1.6,
+        0.65,
+        0
+      ]
+    },
+    {
+      "name": "WP_tpl_entry",
+      "type": "Object3D",
+      "position": [
+        7.6,
+        -1.6,
+        18
+      ]
+    },
+    {
+      "name": "WP_tpl_spot_1",
+      "type": "Object3D",
+      "position": [
+        7,
+        -1.6,
+        16.6
+      ]
+    },
+    {
+      "name": "WP_tpl_spot_2",
+      "type": "Object3D",
+      "position": [
+        8.6,
+        -1.6,
+        15.4
+      ]
+    },
+    {
+      "name": "TPL_cozy_shop",
+      "type": "Group",
+      "position": [
+        -9.5,
+        0,
+        -14.2
+      ]
+    },
+    {
+      "name": "FLOOR_tpl_cozy_shop",
+      "type": "Mesh",
+      "position": [
+        -9.5,
+        -0.08,
+        -14.2
+      ],
+      "center": [
+        -9.5,
+        -0.08,
+        -14.2
+      ],
+      "size": [
+        7,
+        0.16,
+        6.5
+      ]
+    },
+    {
+      "name": "WALL_tpl_n",
+      "type": "Mesh",
+      "position": [
+        -9.5,
+        1.25,
+        -17.37
+      ],
+      "center": [
+        -9.5,
+        1.25,
+        -17.37
+      ],
+      "size": [
+        7,
+        2.5,
+        0.16
+      ]
+    },
+    {
+      "name": "WALL_tpl_w",
+      "type": "Mesh",
+      "position": [
+        -12.92,
+        1.25,
+        -14.2
+      ],
+      "center": [
+        -12.92,
+        1.25,
+        -14.2
+      ],
+      "size": [
+        0.16,
+        2.5,
+        6.5
+      ]
+    },
+    {
+      "name": "FURN_tpl_shelf",
+      "type": "Mesh",
+      "position": [
+        -8.7,
+        0.9,
+        -17
+      ],
+      "center": [
+        -8.7,
+        0.9,
+        -17
+      ],
+      "size": [
+        2.4,
+        1.8,
+        0.45
+      ]
+    },
+    {
+      "name": "FURN_tpl_table",
+      "type": "Mesh",
+      "position": [
+        -10.5,
+        0.375,
+        -14
+      ],
+      "center": [
+        -10.5,
+        0.375,
+        -14
+      ],
+      "size": [
+        1.1,
+        0.75,
+        1.1
+      ]
+    },
+    {
+      "name": "GROUP_tpl_shop",
+      "type": "Group",
+      "position": [
+        -9.5,
+        0,
+        -14.2
+      ]
+    },
+    {
+      "name": "POST_tpl_shop",
+      "type": "Mesh",
+      "position": [
+        -9.5,
+        1.25,
+        -14.2
+      ],
+      "center": [
+        -9.5,
+        1.25,
+        -14.2
+      ],
+      "size": [
+        0.08,
+        2.1,
+        0.08
+      ]
+    },
+    {
+      "name": "LAMP_SHADE_tpl_shop",
+      "type": "Mesh",
+      "position": [
+        -9.5,
+        2.4,
+        -14.2
+      ],
+      "center": [
+        -9.5,
+        2.4,
+        -14.2
+      ],
+      "size": [
+        0.26,
+        0.26,
+        0.26
+      ]
+    },
+    {
+      "name": "LIGHT_lamp_tpl_shop",
+      "type": "PointLight",
+      "position": [
+        -9.5,
+        2.25,
+        -14.2
+      ],
+      "userData": {
+        "three_distance": 6,
+        "three_decay": 1.6
+      }
+    },
+    {
+      "name": "BOARD_tpl_sign",
+      "type": "Mesh",
+      "position": [
+        -11.1,
+        1.35,
+        -17.05
+      ],
+      "center": [
+        -11.1,
+        1.35,
+        -17.05
+      ],
+      "size": [
+        1.6,
+        0.65,
+        0
+      ]
+    },
+    {
+      "name": "WP_tpl_entry",
+      "type": "Object3D",
+      "position": [
+        -9.5,
+        0,
+        -12
+      ]
+    },
+    {
+      "name": "WP_tpl_spot_1",
+      "type": "Object3D",
+      "position": [
+        -10.1,
+        0,
+        -13.4
+      ]
+    },
+    {
+      "name": "WP_tpl_spot_2",
+      "type": "Object3D",
+      "position": [
+        -8.5,
+        0,
+        -14.6
+      ]
+    },
+    {
+      "name": "TPL_quiet_corner",
+      "type": "Group",
+      "position": [
+        0,
+        0,
+        -14.2
+      ]
+    },
+    {
+      "name": "FLOOR_tpl_quiet_corner",
+      "type": "Mesh",
+      "position": [
+        0,
+        -0.08,
+        -14.2
+      ],
+      "center": [
+        0,
+        -0.08,
+        -14.2
+      ],
+      "size": [
+        7,
+        0.16,
+        7
+      ]
+    },
+    {
+      "name": "WALL_tpl_parapet_n",
+      "type": "Mesh",
+      "position": [
+        0,
+        0.475,
+        -17.5
+      ],
+      "center": [
+        0,
+        0.475,
+        -17.5
+      ],
+      "size": [
+        7,
+        0.95,
+        0.2
+      ]
+    },
+    {
+      "name": "FURN_tpl_bench",
+      "type": "Mesh",
+      "position": [
+        0,
+        0.24,
+        -16.6
+      ],
+      "center": [
+        0,
+        0.24,
+        -16.6
+      ],
+      "size": [
+        1.8,
+        0.48,
+        0.55
+      ]
+    },
+    {
+      "name": "GROUP_tpl_quiet",
+      "type": "Group",
+      "position": [
+        0,
+        0,
+        -14.2
+      ]
+    },
+    {
+      "name": "POST_tpl_quiet",
+      "type": "Mesh",
+      "position": [
+        2.5,
+        1.05,
+        -16.6
+      ],
+      "center": [
+        2.5,
+        1.05,
+        -16.6
+      ],
+      "size": [
+        0.08,
+        2.1,
+        0.08
+      ]
+    },
+    {
+      "name": "LAMP_SHADE_tpl_quiet",
+      "type": "Mesh",
+      "position": [
+        2.5,
+        2.2,
+        -16.6
+      ],
+      "center": [
+        2.5,
+        2.2,
+        -16.6
+      ],
+      "size": [
+        0.26,
+        0.26,
+        0.26
+      ]
+    },
+    {
+      "name": "LIGHT_lamp_tpl_quiet",
+      "type": "PointLight",
+      "position": [
+        2.5,
+        2.05,
+        -16.6
+      ],
+      "userData": {
+        "three_distance": 6,
+        "three_decay": 1.6
+      }
+    },
+    {
+      "name": "BOARD_tpl_sign",
+      "type": "Mesh",
+      "position": [
+        -1.6,
+        1.35,
+        -17.05
+      ],
+      "center": [
+        -1.6,
+        1.35,
+        -17.05
+      ],
+      "size": [
+        1.6,
+        0.65,
+        0
+      ]
+    },
+    {
+      "name": "WP_tpl_entry",
+      "type": "Object3D",
+      "position": [
+        0,
+        0,
+        -12
+      ]
+    },
+    {
+      "name": "WP_tpl_spot_1",
+      "type": "Object3D",
+      "position": [
+        -0.6,
+        0,
+        -13.4
+      ]
+    },
+    {
+      "name": "WP_tpl_spot_2",
+      "type": "Object3D",
+      "position": [
+        1,
+        0,
+        -14.6
+      ]
+    }
+  ],
+  "modules": {
+    "town_base": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "footprint": [
+        31.5,
+        44.1
+      ],
+      "maxHeight": 2.4
+    },
+    "venue_cafe": {
+      "position": [
+        -11.4,
+        0,
+        1.2
+      ],
+      "footprint": [
+        6.8,
+        5.8
+      ],
+      "maxHeight": 2.9
+    },
+    "venue_library": {
+      "position": [
+        12.6,
+        0,
+        -6.4
+      ],
+      "footprint": [
+        7.2,
+        6
+      ],
+      "maxHeight": 2.9
+    },
+    "venue_store": {
+      "position": [
+        -11,
+        -0.8,
+        9.2
+      ],
+      "footprint": [
+        5.4,
+        4
+      ],
+      "maxHeight": 2.4
+    },
+    "tpl_outdoor_park": {
+      "position": [
+        7.6,
+        -1.6,
+        15.8
+      ],
+      "footprint": [
+        8,
+        8
+      ],
+      "maxHeight": 3.4
+    },
+    "tpl_cozy_shop": {
+      "position": [
+        -9.5,
+        0,
+        -14.2
+      ],
+      "footprint": [
+        7,
+        6.5
+      ],
+      "maxHeight": 2.8
+    },
+    "tpl_quiet_corner": {
+      "position": [
+        0,
+        0,
+        -14.2
+      ],
+      "footprint": [
+        7,
+        7
+      ],
+      "maxHeight": 3
+    },
+    "venue_parcel": {
+      "position": [
+        -7,
+        -1.6,
+        16.1
+      ],
+      "footprint": [
+        6.2,
+        5.2
+      ],
+      "maxHeight": 2.4
+    },
+    "venue_flea": {
+      "position": [
+        13,
+        0,
+        3.5
+      ],
+      "footprint": [
+        4.4,
+        4.4
+      ],
+      "maxHeight": 2.4
+    },
+    "venue_workshop": {
+      "position": [
+        0,
+        0,
+        -14.2
+      ],
+      "footprint": [
+        6.6,
+        6.6
+      ],
+      "maxHeight": 2.9
+    },
+    "venue_nightmarket": {
+      "position": [
+        12,
+        -0.8,
+        9.2
+      ],
+      "footprint": [
+        4.4,
+        3
+      ],
+      "maxHeight": 2.4
+    },
+    "venue_arcade": {
+      "position": [
+        -9.5,
+        0,
+        -14.2
+      ],
+      "footprint": [
+        7,
+        7
+      ],
+      "maxHeight": 2.9
+    },
+    "venue_pocket": {
+      "position": [
+        -7.8,
+        -2,
+        22.4
+      ],
+      "footprint": [
+        4.8,
+        3.4
+      ],
+      "maxHeight": 2
+    },
+    "venue_popup": {
+      "position": [
+        7.6,
+        -1.6,
+        15.8
+      ],
+      "footprint": [
+        6.6,
+        6.4
+      ],
+      "maxHeight": 2.4
+    }
+  },
+  "slots": {
+    "n1": {
+      "id": "n1",
+      "ring": "back",
+      "label": "后院西槽 · 桌游吧/街机厅（小店模板顶替）",
+      "origin": [
+        -9.5,
+        0,
+        -14.2
+      ],
+      "footprint": [
+        8,
+        8
+      ],
+      "maxHeight": 4.2,
+      "facing": "S",
+      "linkWaypoint": "WP_TOWN_slot_n1",
+      "accepts": [
+        "outdoor_park",
+        "cozy_shop",
+        "quiet_corner",
+        "venue"
+      ],
+      "capacity": 1
+    },
+    "n2": {
+      "id": "n2",
+      "ring": "back",
+      "label": "后院中槽 · 手作工坊/暗房（静角模板顶替）",
+      "origin": [
+        0,
+        0,
+        -14.2
+      ],
+      "footprint": [
+        7.2,
+        7.2
+      ],
+      "maxHeight": 4.2,
+      "facing": "S",
+      "linkWaypoint": "WP_TOWN_slot_n2",
+      "accepts": [
+        "cozy_shop",
+        "quiet_corner",
+        "venue"
+      ],
+      "capacity": 1
+    },
+    "e1": {
+      "id": "e1",
+      "ring": "plateau",
+      "label": "东侧口袋槽 · 跳蚤市场/布告栏（贴图书馆）",
+      "origin": [
+        13,
+        0,
+        3.5
+      ],
+      "footprint": [
+        5,
+        5
+      ],
+      "maxHeight": 2.4,
+      "facing": "W",
+      "linkWaypoint": "WP_TOWN_slot_e1",
+      "accepts": [
+        "venue"
+      ],
+      "capacity": 1
+    },
+    "ye": {
+      "id": "ye",
+      "ring": "yard",
+      "label": "前院东槽 · 夜市大排档/社区厨房",
+      "origin": [
+        12,
+        -0.8,
+        9.2
+      ],
+      "footprint": [
+        5,
+        3.6
+      ],
+      "maxHeight": 2.4,
+      "facing": "W",
+      "linkWaypoint": "WP_TOWN_slot_ye",
+      "accepts": [
+        "venue"
+      ],
+      "capacity": 1
+    },
+    "s1": {
+      "id": "s1",
+      "ring": "street",
+      "label": "街西槽 · 快递驿站/漂流信箱（下排广场西）",
+      "origin": [
+        -7,
+        -1.6,
+        16.1
+      ],
+      "footprint": [
+        6.8,
+        5.8
+      ],
+      "maxHeight": 2.9,
+      "facing": "E",
+      "linkWaypoint": "WP_TOWN_slot_s1",
+      "accepts": [
+        "venue"
+      ],
+      "capacity": 1
+    },
+    "s2": {
+      "id": "s2",
+      "ring": "street",
+      "label": "街东槽 · 快闪空地（公园模板顶替）",
+      "origin": [
+        7.6,
+        -1.6,
+        15.8
+      ],
+      "footprint": [
+        8,
+        8
+      ],
+      "maxHeight": 3.4,
+      "facing": "S",
+      "linkWaypoint": "WP_TOWN_slot_s2",
+      "accepts": [
+        "outdoor_park",
+        "quiet_corner"
+      ],
+      "capacity": 1
+    },
+    "s3": {
+      "id": "s3",
+      "ring": "street",
+      "label": "街角西槽 · 口袋公园",
+      "origin": [
+        -7.8,
+        -2,
+        22.4
+      ],
+      "footprint": [
+        5.4,
+        4
+      ],
+      "maxHeight": 2.4,
+      "facing": "E",
+      "linkWaypoint": "WP_TOWN_slot_s3",
+      "accepts": [
+        "venue"
+      ],
+      "capacity": 1
+    }
+  },
+  "lanes": {
+    "back": [
+      -10.4,
+      8,
+      -10.1,
+      -8.7
+    ],
+    "east": [
+      6.4,
+      8,
+      -8.7,
+      -1.7
+    ],
+    "west": [
+      -7.6,
+      -6,
+      -8.7,
+      4.6
+    ]
+  },
+  "templateSlots": {
+    "outdoor_park": "s2",
+    "cozy_shop": "n1",
+    "quiet_corner": "n2"
+  },
+  "slotModules": {
+    "venue_parcel": {
+      "slot": "s1",
+      "label": "快递驿站 / 漂流信箱",
+      "footprint": [
+        6.2,
+        5.2
+      ],
+      "maxHeight": 2.4,
+      "enclosed": false,
+      "waypoints": {
+        "WP_parcel_door": [
+          2.4,
+          0.06,
+          0.5
+        ],
+        "WP_parcel_lockers": [
+          -1.6,
+          0.06,
+          0.1
+        ],
+        "WP_parcel_letters": [
+          0.9,
+          0.06,
+          1.5
+        ]
+      }
+    },
+    "venue_flea": {
+      "slot": "e1",
+      "label": "跳蚤市场 / 社区布告栏",
+      "footprint": [
+        4.4,
+        4.4
+      ],
+      "maxHeight": 2.4,
+      "enclosed": false,
+      "waypoints": {
+        "WP_flea_entry": [
+          -1.7,
+          0.04,
+          0.4
+        ],
+        "WP_flea_board": [
+          -0.6,
+          0.04,
+          -1
+        ],
+        "WP_flea_stall": [
+          0.6,
+          0.04,
+          0.6
+        ]
+      }
+    },
+    "venue_workshop": {
+      "slot": "n2",
+      "label": "手作工坊 / 暗房",
+      "footprint": [
+        6.6,
+        6.6
+      ],
+      "maxHeight": 2.9,
+      "enclosed": true,
+      "waypoints": {
+        "WP_workshop_door": [
+          0.6,
+          0.04,
+          1.5
+        ],
+        "WP_workshop_bench": [
+          -1.6,
+          0.04,
+          1.85
+        ],
+        "WP_workshop_photos": [
+          2.2,
+          0.04,
+          1.95
+        ]
+      }
+    },
+    "venue_nightmarket": {
+      "slot": "ye",
+      "label": "夜市大排档 / 社区厨房",
+      "footprint": [
+        4.4,
+        3
+      ],
+      "maxHeight": 2.4,
+      "enclosed": false,
+      "waypoints": {
+        "WP_nightmarket_entry": [
+          -1.7,
+          0.04,
+          0
+        ],
+        "WP_nightmarket_table": [
+          -0.4,
+          0.04,
+          0.15
+        ],
+        "WP_nightmarket_stove": [
+          0.8,
+          0.04,
+          0.2
+        ]
+      }
+    },
+    "venue_arcade": {
+      "slot": "n1",
+      "label": "桌游吧 / 街机厅",
+      "footprint": [
+        7,
+        7
+      ],
+      "maxHeight": 2.9,
+      "enclosed": true,
+      "waypoints": {
+        "WP_arcade_door": [
+          0,
+          0.04,
+          1
+        ],
+        "WP_arcade_claw": [
+          -1.5,
+          0.04,
+          2.2
+        ],
+        "WP_arcade_table": [
+          0.9,
+          0.04,
+          2.6
+        ]
+      }
+    },
+    "venue_pocket": {
+      "slot": "s3",
+      "label": "口袋公园",
+      "footprint": [
+        4.8,
+        3.4
+      ],
+      "maxHeight": 2,
+      "enclosed": false,
+      "waypoints": {
+        "WP_pocket_entry": [
+          2,
+          0.04,
+          -0.3
+        ],
+        "WP_pocket_bench": [
+          -0.7,
+          0.04,
+          -0.3
+        ],
+        "WP_pocket_bath": [
+          0.7,
+          0.04,
+          0.75
+        ]
+      }
+    },
+    "venue_popup": {
+      "slot": "s2",
+      "label": "快闪空地（季节轮换）",
+      "footprint": [
+        6.6,
+        6.4
+      ],
+      "maxHeight": 2.4,
+      "enclosed": false,
+      "waypoints": {
+        "WP_popup_entry": [
+          -2.9,
+          0.04,
+          -0.2
+        ],
+        "WP_popup_stalls": [
+          0.2,
+          0.04,
+          -0.7
+        ],
+        "WP_popup_stage": [
+          0.9,
+          0.04,
+          1.5
+        ]
+      }
+    }
+  },
+  "base": {
+    "x": [
+      -15,
+      16.5
+    ],
+    "z": [
+      -18.6,
+      25.5
+    ]
+  }
+}

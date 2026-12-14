@@ -1,0 +1,419 @@
+{
+  "modules": {
+    "town_base": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "footprint": [
+        25,
+        33.7
+      ],
+      "maxHeight": 2.4
+    },
+    "venue_cafe": {
+      "position": [
+        -7,
+        -1.6,
+        16.1
+      ],
+      "footprint": [
+        6.8,
+        5.8
+      ],
+      "maxHeight": 2.9
+    },
+    "venue_library": {
+      "position": [
+        7.2,
+        -1.6,
+        16.1
+      ],
+      "footprint": [
+        7.2,
+        6
+      ],
+      "maxHeight": 2.9
+    },
+    "venue_store": {
+      "position": [
+        -7.8,
+        -2,
+        22.4
+      ],
+      "footprint": [
+        5.4,
+        4
+      ],
+      "maxHeight": 2.4
+    },
+    "tpl_outdoor_park": {
+      "position": [
+        45,
+        0,
+        0
+      ],
+      "footprint": [
+        8,
+        8
+      ],
+      "maxHeight": 3.2
+    },
+    "tpl_cozy_shop": {
+      "position": [
+        60,
+        0,
+        0
+      ],
+      "footprint": [
+        7,
+        6.5
+      ],
+      "maxHeight": 2.8
+    },
+    "tpl_quiet_corner": {
+      "position": [
+        75,
+        0,
+        0
+      ],
+      "footprint": [
+        7,
+        7
+      ],
+      "maxHeight": 3
+    }
+  },
+  "waypoints": {
+    "WP_entry_out": [
+      6.05,
+      0,
+      -0.65
+    ],
+    "WP_roof_stair_0": [
+      6.05,
+      0,
+      -1.35
+    ],
+    "WP_TOWN_porch_e": [
+      7.2,
+      0,
+      -0.65
+    ],
+    "WP_TOWN_apt_stair_top": [
+      7.2,
+      0,
+      1.2
+    ],
+    "WP_TOWN_apt_stair_mid": [
+      7.2,
+      -0.4,
+      3.8
+    ],
+    "WP_TOWN_yard_entry": [
+      7.2,
+      -0.8,
+      6.6
+    ],
+    "WP_TOWN_yard_center": [
+      0,
+      -0.8,
+      8.8
+    ],
+    "WP_TOWN_yard_bench": [
+      -2.4,
+      -0.8,
+      8.4
+    ],
+    "WP_TOWN_yard_mailbox": [
+      3.2,
+      -0.8,
+      9.8
+    ],
+    "WP_TOWN_alley_stair_top": [
+      0,
+      -0.8,
+      11.2
+    ],
+    "WP_TOWN_alley_stair_bot": [
+      0,
+      -1.6,
+      13
+    ],
+    "WP_TOWN_alley_mid": [
+      0,
+      -1.6,
+      16.1
+    ],
+    "WP_TOWN_cafe_door": [
+      -3.4,
+      -1.6,
+      16.1
+    ],
+    "WP_TOWN_library_door": [
+      3.4,
+      -1.6,
+      16.1
+    ],
+    "WP_TOWN_alley_south": [
+      0,
+      -2,
+      21.8
+    ],
+    "WP_TOWN_store_front": [
+      -4.2,
+      -2,
+      22
+    ],
+    "WP_TOWN_signpost_spot": [
+      3.8,
+      -2,
+      22
+    ],
+    "WP_cafe_entry": [
+      -4.1,
+      -1.6,
+      16.1
+    ],
+    "WP_cafe_bar_1": [
+      -6.8,
+      -1.6,
+      15.1
+    ],
+    "WP_cafe_booth_1": [
+      -9,
+      -1.6,
+      16.2
+    ],
+    "WP_cafe_booth_2": [
+      -9,
+      -1.6,
+      17.6
+    ],
+    "WP_cafe_jukebox": [
+      -8.8,
+      -1.6,
+      14.3
+    ],
+    "WP_lib_entry": [
+      4.2,
+      -1.6,
+      16.1
+    ],
+    "WP_lib_table_1": [
+      6.8,
+      -1.6,
+      16
+    ],
+    "WP_lib_table_2": [
+      8.4,
+      -1.6,
+      16
+    ],
+    "WP_lib_shelf": [
+      7.2,
+      -1.6,
+      14.2
+    ],
+    "WP_lib_board": [
+      5.4,
+      -1.6,
+      14.2
+    ],
+    "WP_lib_newsstand": [
+      3.4,
+      -1.6,
+      17.6
+    ],
+    "WP_store_entry": [
+      -5.6,
+      -1.92,
+      22.1
+    ],
+    "WP_store_counter": [
+      -6.45,
+      -1.92,
+      22.1
+    ],
+    "WP_store_shelf_1": [
+      -8.3,
+      -1.92,
+      22.41
+    ],
+    "WP_store_window": [
+      -6.75,
+      -1.92,
+      23.55
+    ],
+    "WP_tpl_outdoor_park_1": [
+      44.2,
+      0,
+      0.8
+    ],
+    "WP_tpl_outdoor_park_2": [
+      46,
+      0,
+      -0.4
+    ],
+    "WP_tpl_cozy_shop_1": [
+      59.4,
+      0,
+      0.8
+    ],
+    "WP_tpl_cozy_shop_2": [
+      61,
+      0,
+      -0.5
+    ],
+    "WP_tpl_quiet_corner_1": [
+      74.4,
+      0,
+      0.6
+    ],
+    "WP_tpl_quiet_corner_2": [
+      76,
+      0,
+      -0.6
+    ]
+  },
+  "edges": [
+    [
+      "WP_entry_out",
+      "WP_roof_stair_0"
+    ],
+    [
+      "WP_entry_out",
+      "WP_TOWN_porch_e"
+    ],
+    [
+      "WP_TOWN_porch_e",
+      "WP_TOWN_apt_stair_top"
+    ],
+    [
+      "WP_TOWN_apt_stair_top",
+      "WP_TOWN_apt_stair_mid"
+    ],
+    [
+      "WP_TOWN_apt_stair_mid",
+      "WP_TOWN_yard_entry"
+    ],
+    [
+      "WP_TOWN_yard_entry",
+      "WP_TOWN_yard_mailbox"
+    ],
+    [
+      "WP_TOWN_yard_entry",
+      "WP_TOWN_yard_center"
+    ],
+    [
+      "WP_TOWN_yard_mailbox",
+      "WP_TOWN_yard_center"
+    ],
+    [
+      "WP_TOWN_yard_center",
+      "WP_TOWN_yard_bench"
+    ],
+    [
+      "WP_TOWN_yard_center",
+      "WP_TOWN_alley_stair_top"
+    ],
+    [
+      "WP_TOWN_alley_stair_top",
+      "WP_TOWN_alley_stair_bot"
+    ],
+    [
+      "WP_TOWN_alley_stair_bot",
+      "WP_TOWN_alley_mid"
+    ],
+    [
+      "WP_TOWN_alley_mid",
+      "WP_TOWN_cafe_door"
+    ],
+    [
+      "WP_TOWN_alley_mid",
+      "WP_TOWN_library_door"
+    ],
+    [
+      "WP_TOWN_alley_mid",
+      "WP_TOWN_alley_south"
+    ],
+    [
+      "WP_TOWN_alley_south",
+      "WP_TOWN_store_front"
+    ],
+    [
+      "WP_TOWN_alley_south",
+      "WP_TOWN_signpost_spot"
+    ],
+    [
+      "WP_TOWN_cafe_door",
+      "WP_cafe_entry"
+    ],
+    [
+      "WP_cafe_entry",
+      "WP_cafe_bar_1"
+    ],
+    [
+      "WP_cafe_entry",
+      "WP_cafe_booth_1"
+    ],
+    [
+      "WP_cafe_booth_1",
+      "WP_cafe_booth_2"
+    ],
+    [
+      "WP_cafe_bar_1",
+      "WP_cafe_jukebox"
+    ],
+    [
+      "WP_TOWN_library_door",
+      "WP_lib_entry"
+    ],
+    [
+      "WP_TOWN_library_door",
+      "WP_lib_newsstand"
+    ],
+    [
+      "WP_lib_entry",
+      "WP_lib_table_1"
+    ],
+    [
+      "WP_lib_table_1",
+      "WP_lib_table_2"
+    ],
+    [
+      "WP_lib_table_1",
+      "WP_lib_shelf"
+    ],
+    [
+      "WP_lib_entry",
+      "WP_lib_board"
+    ],
+    [
+      "WP_TOWN_store_front",
+      "WP_store_entry"
+    ],
+    [
+      "WP_store_entry",
+      "WP_store_counter"
+    ],
+    [
+      "WP_store_entry",
+      "WP_store_shelf_1"
+    ],
+    [
+      "WP_store_entry",
+      "WP_store_window"
+    ],
+    [
+      "WP_store_counter",
+      "WP_store_shelf_1"
+    ]
+  ],
+  "cameraDir": [
+    0.5550090125193687,
+    0.5423951713257467,
+    0.6306920596811009
+  ]
+}

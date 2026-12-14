@@ -1,0 +1,46 @@
+{
+  "name": "terrarium-studio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vue-tsc --noEmit && vite build",
+    "typecheck": "vue-tsc --noEmit",
+    "test": "vitest run",
+    "import:avatars": "node scripts/import-videoclips-avatars.mjs",
+    "import:outfits": "node scripts/import-outfit-packs.mjs",
+    "anchors:avatars": "node scripts/compute-head-anchors.mjs",
+    "parts:avatars": "node scripts/segment-outfit-parts.mjs",
+    "parts:review": "node scripts/segment-outfit-parts.mjs --dry",
+    "preview:looks": "node --experimental-strip-types scripts/preview-outfit-looks.mjs",
+    "validate:glb": "node scripts/validate-glb.mjs",
+    "check:town": "node scripts/check-town-contract.mjs",
+    "check:store": "node scripts/check-store-walkable.mjs",
+    "export:town-glb-layout": "node scripts/export-town-glb-layout.mjs",
+    "export:layout": "vite-node scripts/export-layout.ts",
+    "export:town-layout": "vite-node scripts/export-town-layout.ts",
+    "export:decor-whitelist": "vite-node scripts/export-decor-whitelist.ts",
+    "preview": "vite preview --host",
+    "build:wallpaper": "vite build --config vite.wallpaper.config.ts",
+    "build:share": "vite build --config vite.share.config.ts",
+    "serve:share": "node scripts/share-server.mjs"
+  },
+  "dependencies": {
+    "lucide-vue-next": "^0.468.0",
+    "pinia": "^2.2.6",
+    "three": "^0.170.0",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.0.10",
+    "@gltf-transform/extensions": "^4.0.10",
+    "@types/three": "^0.170.0",
+    "@vitejs/plugin-vue": "^5.2.0",
+    "sharp": "^0.33.5",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.0",
+    "vitest": "^2.1.8",
+    "vue-tsc": "^2.1.10"
+  }
+}

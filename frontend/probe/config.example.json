@@ -1,0 +1,5 @@
+{
+  "serverUrl": "http://localhost:3456",
+  "token": "REPLACE_WITH_TERRARIUM_TOKEN",
+  "intervalSeconds": 60
+}

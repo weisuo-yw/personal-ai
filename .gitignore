@@ -1,0 +1,37 @@
+# 依赖与构建产物
+node_modules/
+dist/
+dist-*/
+tmp/
+*.log
+
+# 本地配置与密钥（永远不要提交）
+.env
+.env.local
+.env.*.local
+frontend/probe/config.local.json
+frontend/probe/probe-config.json
+frontend/probe/latest_screen.jpg
+
+# 不随仓库分发的资源（见 README「资源说明」）
+frontend/public/vendor/live2d/
+frontend/public/assets/live2d/*/
+frontend/public/assets/residents/*/sheets/
+frontend/public/assets/residents/*/portrait.webp
+frontend/public/assets/npcs/
+frontend/assets-source/
+
+# Blender / Python / 系统杂项
+*.blend
+*.blend1
+*.blend2
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# 本机 AI 工具配置
+.claude/
+.codex/
+.agents/
+.mcp.json

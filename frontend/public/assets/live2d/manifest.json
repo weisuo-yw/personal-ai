@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "root": "assets/live2d/",
+  "chibi": { "renderSize": 512, "lowSize": 384 },
+  "characters": {
+    "claude-a": {
+      "portrait": { "model": "claude-a/portrait/model.model3.json", "ready": false },
+      "chibi": { "model": "claude-a/chibi/model.model3.json", "ready": false }
+    },
+    "claude-b": {
+      "portrait": { "model": "claude-b/portrait/model.model3.json", "ready": false, "view": { "fit": "width", "zoom": 1.3, "centerX": 0.5, "centerY": 0.285 }, "motion": { "angleX": 12, "angleY": 12, "angleZ": 5, "bodyX": 4, "eyeBall": 1, "gazeSpeed": 0.5, "speechShapes": true, "mouthIdle": true } },
+      "chibi": { "model": "claude-b/chibi/model.model3.json", "ready": false }
+    },
+    "gemini-c": {
+      "portrait": { "model": "gemini-c/portrait/model.model3.json", "ready": false },
+      "chibi": { "model": "gemini-c/chibi/model.model3.json", "ready": false }
+    },
+    "deepseek-d": {
+      "portrait": { "model": "deepseek-d/portrait/model.model3.json", "ready": false },
+      "chibi": { "model": "deepseek-d/chibi/model.model3.json", "ready": false }
+    },
+    "qwen": {
+      "portrait": { "model": "qwen/portrait/model.model3.json", "ready": false },
+      "chibi": { "model": "qwen/chibi/model.model3.json", "ready": false }
+    }
+  }
+}
